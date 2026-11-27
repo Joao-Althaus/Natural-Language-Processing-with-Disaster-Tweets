@@ -1,0 +1,17 @@
+Exemplos_Relatorios
+Exemplos_Relatorios.zip
+Submissions
+
+# Dados do Kaggle
+/NLP-Disaster-tweets/
+
+# Ambientes e caches do Python/Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credenciais locais
+.env
+kaggle.json
