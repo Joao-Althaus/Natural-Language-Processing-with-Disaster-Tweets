@@ -20,11 +20,17 @@ Os dados ficam fora do repositório. Para executar `trabalho_final_ml.ipynb`, ba
 Crie a pasta `NLP-Disaster-tweets/` na raiz do repositório e extraia nela `train.csv`, `test.csv` e `sample_submission.csv`. A estrutura local deve ficar assim.
 
 ```text
-NLP-Disaster-tweets/
-├── train.csv
-├── test.csv
-└── sample_submission.csv
-trabalho_final_ml.ipynb
+Natural-Language-Processing-with-Disaster-Tweets/
+├── Images/
+│   └── UPF-logo-color-vertical-complemento.png
+├── NLP-Disaster-tweets/
+│   ├── train.csv
+│   ├── test.csv
+│   └── sample_submission.csv
+├── Submissions/
+├── README.md
+├── requirements.txt
+└── trabalho_final_ml.ipynb
 ```
 
 Abra o notebook com a raiz do repositório como diretório de trabalho. As células usam caminhos relativos a essa pasta.

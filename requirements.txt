@@ -3,3 +3,4 @@ transformers
 scikit-learn
 torch
 matplotlib
+emoji==0.6.0
