@@ -15,7 +15,7 @@ O desafio do Kaggle propõe um problema de classificação binária de texto. A 
 
 ## Dados e execução do notebook
 
-Os dados ficam fora do repositório. Para executar `trabalho_final_ml.ipynb`, baixe os arquivos na [aba Data da competição no Kaggle](https://www.kaggle.com/competitions/nlp-getting-started/data). Entre na sua conta e aceite as regras da competição se o Kaggle solicitar.
+Os CSVs originais do Kaggle são baixados separadamente. Os dados preparados ficam no repositório. Para preparar os dados, baixe os arquivos na [aba Data da competição no Kaggle](https://www.kaggle.com/competitions/nlp-getting-started/data). Entre na sua conta e aceite as regras da competição se o Kaggle solicitar.
 
 Crie a pasta `NLP-Disaster-tweets/` na raiz do repositório e extraia nela `train.csv`, `test.csv` e `sample_submission.csv`. A estrutura local deve ficar assim.
 
@@ -30,7 +30,35 @@ Natural-Language-Processing-with-Disaster-Tweets/
 ├── Submissions/
 ├── README.md
 ├── requirements.txt
-└── trabalho_final_ml.ipynb
+├── 01_preprocessamento.ipynb
+├── 02_mlp.ipynb
+├── 03_svm.ipynb
+└── 04_transformers.ipynb
 ```
 
 Abra o notebook com a raiz do repositório como diretório de trabalho. As células usam caminhos relativos a essa pasta.
+
+
+## Fluxo dos notebooks
+
+Use Git LFS para baixar os checkpoints e os embeddings versionados. Após clonar, execute `git lfs pull` na raiz do projeto.
+
+Na raiz do projeto, crie um ambiente virtual e instale as dependências. No Windows, execute estes comandos no PowerShell.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+No VS Code ou Jupyter, selecione o Python da pasta .venv como kernel e abra o primeiro notebook.
+
+| Notebook | Etapa |
+|---|---|
+| [01_preprocessamento.ipynb](01_preprocessamento.ipynb) | Limpeza, divisão agrupada e exportação dos textos. As células finais geram os embeddings de text_clean e text_regex para a MLP. |
+| [02_mlp.ipynb](02_mlp.ipynb) | Treino e avaliação da MLP com a versão de embeddings selecionada em VERSAO_TEXTO. |
+| [03_svm.ipynb](03_svm.ipynb) | Treino e seleção das variantes de TF-IDF + SVM com text_clean. |
+| [04_transformers.ipynb](04_transformers.ipynb) | Comparação dos Transformers e execução do BERTweet selecionado. Ative TREINAR para gerar um checkpoint. |
+
+Os arquivos intermediários ficam em NLP-Disaster-tweets/preparados/. text_clean preserva a limpeza básica, e text_regex acrescenta a remoção de URLs, menções e tags simples de HTML. O BERTweet usou text_clean com a normalização do próprio tokenizador. Apenas RoBERTa + regex usou text_regex na comparação.
+
+Cada notebook de modelo pode ser executado após o pré-processamento. Todos gravam as mesmas figuras e tabelas de erros em Images/avaliacao/ e geram o CSV alinhado aos IDs oficiais em Submissions/.

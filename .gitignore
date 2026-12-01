@@ -3,7 +3,8 @@ Exemplos_Relatorios.zip
 Submissions
 
 # Dados do Kaggle
-/NLP-Disaster-tweets/
+/NLP-Disaster-tweets/*
+!/NLP-Disaster-tweets/preparados/
 
 # Ambientes e caches do Python/Jupyter
 .venv/
