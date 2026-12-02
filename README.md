@@ -7,6 +7,7 @@
   <p><strong>João Vitor Althaus Godoi</strong> · 204929<br>
   <strong>Diogo Godoy Brignoni</strong> · 201027</p>
   <p><a href="https://www.kaggle.com/competitions/nlp-getting-started"><img src="https://www.kaggle.com/static/images/favicon.ico" width="16" height="16" alt="Kaggle"> Acessar o desafio no Kaggle</a></p>
+  <p><a href="https://www.youtube.com/watch?v=sLzY7pnRYzM"> Acessar o video no YouTube</a></p>
 </div>
 
 ## Sobre o desafio
